@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-2.0
+#
+# Biometrics subsystem configuration
+#
+
+menuconfig BIOMETRICS
+	tristate "Biometric drivers support"
+	help
+	  The biometrics subsystem provides a unified framework for
+	  drivers for many different types of biometric sensors using a
+	  number of different physical interfaces (serdev, i2c, spi, etc).
+
+if BIOMETRICS
+
+endif #BIOMETRICS
